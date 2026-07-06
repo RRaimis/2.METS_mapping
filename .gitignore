@@ -1,0 +1,26 @@
+# --- DATA IGNORES ---
+# Matches your actual folder names: raw_data and processed_data
+1_data/raw_data/**/*
+1_data/processed_data/**/*
+
+# Ensure the .gitkeep.txt files are NEVER ignored, keeps the folders alive on GitHub/GitLab
+!1_data/raw_data/.gitkeep.txt
+!1_data/processed_data/.gitkeep.txt
+
+# --- FILE TYPES ---
+*.nii
+*.nii.gz
+*.h5
+*.npy
+*.npz
+*.pt
+*.pth
+
+# --- SYSTEM & PYTHON ---
+env/
+.venv/
+!env/environment.yml 
+!env/r_packages.R
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
